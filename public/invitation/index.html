@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maria &amp; Faizan – Wedding Invitation</title>
+<meta name="claude:search" content="Animated wedding invitation for Maria and Faizan, Saturday 9 January 2027, 1pm, Al-Buraq Marquee, Sangla Hill. Deep red night sky with gold fairy lights, a glowing rose arch, cream invitation card, countdown, WhatsApp RSVP and soft chime music. Styled like a luxury digital nikah or walima e-card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<section id="cover" aria-label="Invitation cover">
+  <p class="ar" style="font-size:1.9rem;color:var(--gold);margin:0">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p class="nm">Maria &amp; Faizan</p>
+  <p class="hint">You are invited to our wedding</p>
+  <button id="open" type="button">Open invitation</button>
+  <p class="hint">Turn your sound on for the music</p>
+</section>
+
+<button id="mute" type="button" aria-label="Mute music"></button>
+<!-- <a id="wa" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" href="https://wa.me/923216178683?text=Assalamualaikum!%20I%20have%20a%20question%20about%20Maria%20%26%20Faizan%27s%20wedding."><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-1.9a12.6 12.6 0 0 0 5.6 1.4c7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.8 0-3.6-.5-5.100-1.400l-.4-.2-4.400 1.100 1.200-4.300-.3-.4a10.400 10.400 0 1 1 9 5.200zm5.700-7.800c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7 0a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100 2.100 3.300 5.200 4.600c1.900.8 2.700.9 3.600.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg></a> -->
+
+<header class="hero">
+  <div id="strings" aria-hidden="true"></div><div class="moon" aria-hidden="true"></div>
+  <div class="gate">
+    <div class="curtain"></div>
+    <svg id="roses" viewBox="0 0 300 440" aria-hidden="true"></svg>
+    <div class="txt">
+      <p class="ar r" style="--d:1.4s">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <small class="r" style="--d:2s">The family invites you to the wedding of</small>
+      <div class="nm r" style="--d:2.6s">Maria</div>
+      <div class="and r" style="--d:3s">&amp;</div>
+      <div class="nm r" style="--d:3.4s">Faizan</div>
+      <div class="dt r" style="--d:4s">Saturday · 9 January 2027</div>
+    </div>
+  </div>
+  <div class="scroll r" style="--d:5s">SCROLL</div>
+</header>
+
+<main>
+  <section class="sec view">
+    <div class="paper">
+      <p class="sub">The invitation</p><div class="orn"><b></b></div>
+      <p class="ar"> وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً </p>
+      <p style="font-style:italic;font-size:.95rem">“And He placed between you affection and mercy.”</p>
+      <div class="orn"><b></b></div>
+      <p>You are cordially invited to attend the wedding of</p>
+      <p class="fam">Maria &amp; Faizan</p>
+      <p style="font-size:.85rem;letter-spacing:.14em;text-transform:uppercase">Your presence and blessings will make this occasion even more special</p>
+    </div>
+  </section>
+
+  <section class="sec view">
+    <p class="sub">Save the date</p><h2>The Wedding Day</h2><div class="orn"><b></b></div>
+    <div class="card">
+      <div class="row"><small>Date</small><span>Saturday, 9 January 2027</span><em>Insha’Allah</em></div>
+      <div class="row"><small>Time</small><span>1:00 PM</span></div>
+      <div class="row"><small>Venue</small><span>Al-Buraq Marquee</span><em>Sangla Hill</em></div>
+      <div class="stack">
+        <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/xVwUx8XDSqKPecFSA">Get directions</a>
+        <a class="btn o" target="_blank" rel="noopener" href="https://wa.me/923216178683?text=Assalamualaikum!%20I%20have%20a%20question%20about%20the%20wedding.">Contact us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec view">
+    <p class="sub">Counting the moments</p><h2>Until the Big Day</h2><div class="orn"><b></b></div>
+    <div class="cd" role="timer">
+      <div><b id="cd-d">--</b><small>Days</small></div><div><b id="cd-h">--</b><small>Hours</small></div>
+      <div><b id="cd-m">--</b><small>Mins</small></div><div><b id="cd-s">--</b><small>Secs</small></div>
+    </div>
+    <p id="cd-msg" style="margin-top:1rem;font-size:.95rem;font-style:italic"></p>
+  </section>
+
+  <section class="sec view">
+    <p class="sub">Kindly reply</p>
+    <!-- <h2>RSVP</h2> -->
+    <!-- <div class="orn"><b></b></div> -->
+    <div class="card">
+      <p style="margin-top:0">For any queries or assistance, feel free to reach us on WhatsApp.</p>
+      <div id="guest"></div>
+      <!-- <input id="guest" type="text" placeholder="Your name (e.g. Ahmed &amp; family)" aria-label="Your name" autocomplete="name"> -->
+      <div class="stack">
+        <a class="btn" id="yes" target="_blank" rel="noopener" href="https://wa.me/923216178683?text=Assalamualaikum!%20I%20have%20a%20question%20about%20the%20wedding.">Contact on WhatsApp</a>
+        <a class="btn o" id="no" target="_blank" rel="noopener" href="#"></a>
+      </div>
+      <p style="font-size:.9rem;font-style:italic;margin-bottom:0;opacity:.8">Contact 0321-6178683 on WhatsApp</p>
+    </div>
+  </section>
+
+  <section class="sec view">
+    <p class="sub">A prayer for the couple</p><h2>Barakallahu lakuma</h2><div class="orn"><b></b></div>
+    <p class="ar" style="font-size:1.6rem;color:var(--gold);margin:0">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p style="font-style:italic;font-size:.95rem">“May Allah bless you, shower His blessings upon you, and unite you both in goodness.”</p>
+    <p>Your presence and duas mean the world to us. We look forward to celebrating with you.</p>
+    <div class="stack" style="flex-direction:row;justify-content:center;flex-wrap:wrap">
+      <div class="btn" id="share" target="_blank" rel="noopener">Share on WhatsApp</div>
+      <button class="btn o" id="copy" type="button">Copy link</button>
+    </div>
+  </section>
+</main>
+<p class="foot">With love and duas, Maria &amp; Faizan · 9.1.2027</p>
+
+<script src="script.js"></script>
+</body>
+</html>
