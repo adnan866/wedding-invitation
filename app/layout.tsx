@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-site.vercel.app"), // your real domain
+  metadataBase: new URL("https://maria-faizan-wedding.vercel.app"), // your real domain
   title: "Maria & Faizan – Wedding Invitation",
   description: "Saturday, 9 January 2027 · 1pm · Al-Buraq Marquee, Sangla Hill",
   openGraph: {
