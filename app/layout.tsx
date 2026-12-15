@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Maria & Faizan – Wedding Invitation",
     description: "Saturday, 9 January 2027 · 1pm · Al-Buraq Marquee, Sangla Hill",
-    images: [{ url: "/share.jpg", width: 1200, height: 630 }], // file at public/share.jpg
+    images: [{ url: "/share.webp", width: 1200, height: 630 }], // file at public/share.jpg
   },
 };
 
